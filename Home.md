@@ -1,1 +1,1 @@
-Welcome to the metroaccess wiki!
+Все страницы [здесь](https://github.com/nextgis/metroaccess/wiki/_pages)
