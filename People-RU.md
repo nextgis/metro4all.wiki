@@ -4,8 +4,6 @@
 
 Денис Рыков, [rykovd@gmail.com](mailto:rykovd@gmail.com) (NextGIS, Барнаул) - помощь с веб-разработкой
 
-Иван Карпенко, [karpenkoivan@rambler.ru](mailto:karpenkoivan@rambler.ru) (стажер, МГУ, Москва) - веб-разработка
-
 Ольга Янюк, [olga.yanyuk@gamechangers.ru](mailto:olga.yanyuk@gamechangers.ru) (стажер, СПбГУ, СПб) - сбор данных, мобильное приложение, анализ опыта
 
 Илья Зверев, [zverik@textual.ru](mailto:zverik@textual.ru) (СПб) - координация, сбор данных
