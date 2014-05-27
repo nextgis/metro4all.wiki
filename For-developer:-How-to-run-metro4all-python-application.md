@@ -16,7 +16,7 @@ or simple https:<br/>
 `git pull https://github.com/nextgis/metro4all.git`<br/>
 <br />
 5. Change directory to metro4all project:<br />
-`cd metroaccess`<br />
+`cd metro4all`<br />
 <br />
 6. Install all dependencies for python application:<br />
 `../bin/python web/setup.py develop`<br />
