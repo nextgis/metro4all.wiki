@@ -18,7 +18,7 @@ or simple https:<br/>
 5. Change directory to metro4all project:<br />
 `cd metroaccess`<br />
 <br />
-6. Install all dependency for python application:<br />
+6. Install all dependencies for python application:<br />
 `../bin/python web/setup.py develop`<br />
 <br />
 6. Insert your absolute path to templates folder [here](https://github.com/nextgis/metro4all/blob/master/web/backend.py#L12):<br />
