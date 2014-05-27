@@ -1,8 +1,8 @@
 Steps to run Metro4all python application:
 
-1. Change the current directory to your projects directory:
+Change the current directory to your projects directory:
 
-`cd <projects_directory>`
+    cd <projects_directory>
 
 2. Create new python virtual environment for this project:
 
