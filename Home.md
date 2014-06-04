@@ -1,1 +1,1 @@
-Все страницы [здесь](https://github.com/nextgis/metroaccess/wiki/_pages)
+All pages are [here](https://github.com/nextgis/metroaccess/wiki/_pages)
