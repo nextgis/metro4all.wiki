@@ -36,9 +36,15 @@ python utils/prepare_portals_data.py portals.csv
 6. Закоммитить обновленные файлы в репозиторий и загрузить на сервер.
 
 7. Перезапустить сервис:
-  `supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*`
+
+```bash
+supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
+```
 
 Процесс обновления данных для мобильного приложения:
 --------
 Сформировать пакеты для мобильного приложения (скрипт запускается прямо из клона репозитория, папки utils, имя/пароль - аккаунта с сервера, который может писать в папку данных для моб.приложения):
-  `python prepare_mobile_data.py city USERNAME PASSWORD`
+
+```bash
+python prepare_mobile_data.py city USERNAME PASSWORD`
+```
