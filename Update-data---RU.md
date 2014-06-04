@@ -35,5 +35,5 @@
 7. Перезапустить сервис:
   * supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
 
-8. Сформировать пакеты для мобильного приложения
-  * python utils/prepare_mobile_data.py city USERNAME PASSWORD
+8. Сформировать пакеты для мобильного приложения (скрипт запускается прямо из клона репозитория, папки utils):
+  * python prepare_mobile_data.py city USERNAME PASSWORD
