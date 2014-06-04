@@ -22,7 +22,9 @@
 2. Запустить инструменты подготовки для приведения CSV к формальному виду (названия полей и т.п.):
   
 `python utils/prepare_stations_data.py stations.csv
+
 python utils/prepare_interchanges_data.py interchanges.csv
+
 python utils/prepare_portals_data.py portals.csv`
 
 3. Заменить обновленные файлы в папке metroaccess/data/[город]
