@@ -20,9 +20,9 @@
   * данные по выходам - portals.csv
 
 2. Запустить инструменты подготовки для приведения CSV к формальному виду (названия полей и т.п.):
-  python utils/prepare_stations_data.py stations.csv
-  python utils/prepare_interchanges_data.py interchanges.csv
-  python utils/prepare_portals_data.py portals.csv
+  `python utils/prepare_stations_data.py stations.csv`
+  `python utils/prepare_interchanges_data.py interchanges.csv`
+  `python utils/prepare_portals_data.py portals.csv`
 
 3. Заменить обновленные файлы в папке metroaccess/data/[город]
 
@@ -33,9 +33,9 @@
 6. Закоммитить обновленные файлы в репозиторий и загрузить на сервер.
 
 7. Перезапустить сервис:
-  supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
+  `supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*`
 
 Процесс обновления данных для мобильного приложения:
 --------
 Сформировать пакеты для мобильного приложения (скрипт запускается прямо из клона репозитория, папки utils, имя/пароль - аккаунта с сервера, который может писать в папку данных для моб.приложения):
-  python prepare_mobile_data.py city USERNAME PASSWORD
+  `python prepare_mobile_data.py city USERNAME PASSWORD`
