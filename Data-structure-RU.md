@@ -35,7 +35,7 @@
 
 6. lon - долгота
 
-## portals.csv
+## portals.csv - выходы (маршруты)
 Поля:
 
 1. id_entrance
@@ -64,7 +64,30 @@
 
 13. max_angle
 
-## graph.csv
+## interchanges.csv - пересадки
+Поля:
+
+1. station_from
+
+2. station_to
+
+3. max_width
+
+4. min_step
+
+5. min_step_ramp
+
+6. lift
+
+7. lift_minus_step
+
+8. min_rail_width
+
+9. max_rail_width
+
+10. max_angle
+
+## graph.csv - маршрутный граф
 Поля:
 
 1. id_from - идентификатор станции в начале ребра (**ребра не направленные!** не дублировать в обратном направлении не нужно)
