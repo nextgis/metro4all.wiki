@@ -9,3 +9,7 @@
 3. Add city metro logo graphics to https://github.com/nextgis/metro4all/blob/master/frontend/img/
 
 4. Add city to https://github.com/nextgis/metro4all/blob/master/web/backend.py
+
+5. git pull on the server
+
+6. restart the service
