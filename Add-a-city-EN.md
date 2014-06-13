@@ -19,7 +19,7 @@ Example:
 3. Add city to css: https://github.com/nextgis/metro4all/blob/master/frontend/css/metro4all.css
 
 Example:
-```php
+```css
 .metro-logo-min a {
     background-image: url(../img/metro-logo-min.png);
     padding-left: 50px !important;
