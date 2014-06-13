@@ -2,11 +2,11 @@
 
 2. Add city to https://github.com/nextgis/metro4all/blob/master/frontend/conf/Config.php
 
-* title
-* lat
-* lon
-* route_css_class
+* title - city name
+* lat - latitude
+* lon - longitude
+* route_css_class - css class including link to city metro logo
 
-3. Add city metro logo to https://github.com/nextgis/metro4all/blob/master/frontend/img/
+3. Add city metro logo graphics to https://github.com/nextgis/metro4all/blob/master/frontend/img/
 
 4. Add city to https://github.com/nextgis/metro4all/blob/master/web/backend.py
