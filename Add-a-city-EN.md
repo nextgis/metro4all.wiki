@@ -1,6 +1,12 @@
-1. Prepare data and push it to the repo
+## Prepare data
 
-2. Add city to https://github.com/nextgis/metro4all/blob/master/frontend/conf/Config.php
+https://github.com/nextgis/metro4all/wiki/Prepare-Update-data
+
+Push it to the repo
+
+## Add city to config.php
+
+https://github.com/nextgis/metro4all/blob/master/frontend/conf/Config.php
   * title - city name
   * lat - latitude
   * lon - longitude
@@ -16,7 +22,9 @@ Example:
 )
 ```
 
-3. Add city to css: https://github.com/nextgis/metro4all/blob/master/frontend/css/metro4all.css
+##Add city to css
+
+https://github.com/nextgis/metro4all/blob/master/frontend/css/metro4all.css
 
 Example:
 ```css
@@ -26,10 +34,16 @@ Example:
 }
 ```
 
-3. Add city metro logo graphics to https://github.com/nextgis/metro4all/blob/master/frontend/img/
+##Add city metro logo graphics
 
-4. Add city to https://github.com/nextgis/metro4all/blob/master/web/backend.py
+https://github.com/nextgis/metro4all/blob/master/frontend/img/
 
-5. git pull on the server
+##Add city to backend
 
-6. restart the service
+https://github.com/nextgis/metro4all/blob/master/web/backend.py
+
+##Restart
+
+git pull on the server
+
+Restart the service
