@@ -22,5 +22,4 @@ Print out the scheme or put it on the tablet (you will need the graphics program
 
 Take it to the station and try veryfying as many elements of the scheme as you like.
 
-Use ![legend](http://gis-lab.info/qa/metro4all-method.html#.D0.9E.D1.81.D0.BD.D0.BE.D0.B2.D0.BD.D1.8B.D0.B5_.D1.8D.D0.BB.D0.B5.D0.BC.D0.B5.D0.BD.D1.82.D1.8B)
-
+Use [the list of elements](http://gis-lab.info/qa/metro4all-method.html#.D0.9E.D1.81.D0.BD.D0.BE.D0.B2.D0.BD.D1.8B.D0.B5_.D1.8D.D0.BB.D0.B5.D0.BC.D0.B5.D0.BD.D1.82.D1.8B)
