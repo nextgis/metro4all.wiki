@@ -5,9 +5,9 @@ Strings for mobile app are here:
 - in [Belarusian](https://github.com/nextgis/metro4all/blob/master/android/metro4all/res/values-by/strings.xml)
 
 Strings for web app are here:
-- [RU-EN](https://github.com/nextgis/metro4all/blob/master/frontend/lang/en.php)
-- [RU-PL](https://github.com/nextgis/metro4all/blob/master/frontend/lang/pl.php)
-- [RU-BY](https://github.com/nextgis/metro4all/blob/master/frontend/lang/by.php)
+- [EN-RU](https://github.com/nextgis/metro4all/blob/master/frontend/lang/ru.php)
+- [EN-PL](https://github.com/nextgis/metro4all/blob/master/frontend/lang/pl.php)
+- [EN-BY](https://github.com/nextgis/metro4all/blob/master/frontend/lang/by.php)
 
 Strings for frontend are here:
 - [RU-EN](https://github.com/nextgis/metro4all/blob/master/web/static/m4a/translations/m4a.en.js)
