@@ -40,11 +40,20 @@ https://github.com/nextgis/metro4all/blob/master/frontend/img/
 
 ##Add city to backend
 
+Edit:
+
 https://github.com/nextgis/metro4all/blob/master/web/backend.py
 
 ##Restart
 
 ```bash
-git pull
-supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
+sudo git pull
+sudo chmod +x metroaccess/web/backend.py
+sudo chmod +x metroaccess/web/fcgi.py
+sudo supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
 ```
+
+##Check if it works:
+
+http://demo.nextgis.ru/metro4all/kzn
+
