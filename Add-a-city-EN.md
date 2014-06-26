@@ -72,7 +72,7 @@ Parent page: none
 Order: 0
 
 Text:
-`[metro4all_search name="Warsaw" city="waw" language="pl" center="52.233333, 21.016667" route_css_class="city-3" from="From" to="To" zoom_to="Zoom to" choose_entr="Choose entrance on the map" choose_exit="Choose exit on the map" limitations="Limitations" profile_man="I am walking" profile_wheelchair="I am on a wheelchair" profile_trolley="I am with a cart" route="Route"]`
+```[metro4all_search name="Warsaw" city="waw" language="pl" center="52.233333, 21.016667" route_css_class="city-3" from="From" to="To" zoom_to="Zoom to" choose_entr="Choose entrance on the map" choose_exit="Choose exit on the map" limitations="Limitations" profile_man="I am walking" profile_wheelchair="I am on a wheelchair" profile_trolley="I am with a cart" route="Route"]```
 
 ##Add page translations
 
