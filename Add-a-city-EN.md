@@ -47,3 +47,7 @@ https://github.com/nextgis/metro4all/blob/master/web/backend.py
 git pull on the server
 
 Restart the service
+
+```bash
+supervisorctl -c /home/karavanjow/supervisor/supervisor.conf restart metro4all:*
+```
