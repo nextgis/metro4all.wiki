@@ -82,7 +82,7 @@ Russian:
 Polish:
 `[metro4all_search name="Warszawa" city="waw" language="pl" center="52.233333, 21.016667" route_css_class="city-3" from="Stacja początkowa" to="Stacja końcowa" zoom_to => "Zoom to" choose_entr="Wybierz stację początkową" choose_exit="Wybierz stację końcową" limitations="Ograniczenia" profile_man="Pieszy" profile_wheelchair="Poruszam się na wózku inwalidzkim" profile_trolley="Prowadzę wózek / torbę" route="Trasa"]`
 
-#Add link to menu, etc.
+##Add link to menu, etc.
 
 1) For Menu: 
 - Go to Menu
