@@ -82,7 +82,7 @@ Russian:
 Polish:
 `[metro4all_search name="Warszawa" city="waw" language="pl" center="52.233333, 21.016667" route_css_class="city-3" from="Stacja początkowa" to="Stacja końcowa" zoom_to => "Zoom to" choose_entr="Wybierz stację początkową" choose_exit="Wybierz stację końcową" limitations="Ograniczenia" profile_man="Pieszy" profile_wheelchair="Poruszam się na wózku inwalidzkim" profile_trolley="Prowadzę wózek / torbę" route="Trasa"]`
 
-#Add link to menu, side-button, Apps page and footer
+#Add link to menu, etc.
 
 1) For Menu: 
 - Go to Menu
@@ -99,10 +99,13 @@ Heading: Apps, Find Route
 
 3) For side button:
 - Go to Widgets
-- Add to the first widget: `<li><a href="/ru/waw/">в Варшаве</a></li>`
+- Add to the first widget in Main sidebar: `<li><a href="/ru/waw/">в Варшаве</a></li>`
 - Go to WPML-plugin and update the widget translation into English and Polish
 
 4) For footer:
+- Go to Widgets
+- Add to the widget in Right-Footer sidebar: `<li><a href="/ru/waw/">Варшаве</a></li>`
+- Go to WPML-plugin and update the widget translation into English and Polish
 
 
 
