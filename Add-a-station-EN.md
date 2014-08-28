@@ -1,10 +1,10 @@
 1. Update local repo
 
-```git pull```
+  ```git pull```
 
 2. Go to city folder
 
-```cd metro4all/repo/data/msk```
+  ```cd metro4all/repo/data/msk```
 
 3. Add new station to stations.csv
 
@@ -20,7 +20,7 @@
 
 9. Push back to git
 
-```git push origin master```
+  ```git push origin master```
 
 10. Git pull on server
 
