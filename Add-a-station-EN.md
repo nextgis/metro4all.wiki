@@ -14,14 +14,12 @@
 
 6. If station is part of the interchange - add to interchanges.csv
 
-7. Add new station to lines.csv
+7. Add station's scheme PNG to schemes.
 
-8. Add station's scheme PNG to schemes.
-
-9. Push back to git
+8. Push back to git
 
   ```git push origin master```
 
-10. Git pull on server
+9. Git pull on server
 
-11. Restart
+10. Restart
