@@ -8,7 +8,7 @@
 
 * stations - центры станций, слой точек, атрибуты: id, lat, lon, osm_id, name_ru, name_en, id_line
 * platforms - центры платформ, слой точек, атрибуты: id, lat, lon, osm_id, id_station, id_line
-* exits - входы и выходы, слой точек, атрибуты: id, direction, closed, lat, lon, name_ru, name_en, id_station_1, id_station_2, id_station_3
+* exits - входы и выходы, слой точек, атрибуты: id, direction, closed, lat, lon, name_ru, name_en, id_st_1, id_st_2, id_st_3
 * points - точки, соединяющие линейные слои, слой точек, атрибуты: id
 * nodes - узлы, полигональный слой, атрибуты: id
 * train_lines - пути движения поездов, слой линий, атрибуты: id, oneway, time, id_line_1, id_line_2, id_line_3
