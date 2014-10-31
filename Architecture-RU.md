@@ -115,6 +115,17 @@ nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
                     ],
                     "id": 34
                 },
+```
+
+[Полный ответ](https://gist.github.com/simgislab/ce7ce842be8e3023a1b5)
+
+#### Извлечение информации о пересадках
+Пересадки извлекаются автоматически из построенного маршрута.
+
+В случае наличия пересадки в секция route ответа добавляется параметр <code>interchange</code> (полный пример см. выше):
+
+```json
+...
                 {
                     "station_type": "interchange",
                     "barriers": {
@@ -129,18 +140,63 @@ nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
                         "max_angle": null
                     },
 
+...
 ```
-
-[Полный ответ](https://gist.github.com/simgislab/ce7ce842be8e3023a1b5)
-
-#### Извлечение информации о пересадках
-Пересадки извлекаются автоматически из построенного маршрута.
 
 #### Извлечение информации о порталах
 
-Если указаны ID порталов извлекается информация о параметрах маршрута.
+Если указаны ID порталов извлекается информация и о параметрах маршрута связанных с портала. В этом случае в ответе вместо:
+
+```json
+...
+            "portals": {
+                "portal_to": null,
+                "portal_from": null
+            },
+...
+```
+возвращается заполенная информация по барьерам.
 
 Пример запроса: http://metro4all.org/ajax/ru/msk/routes/search?station_from=34&portal_from=17360&station_to=120&portal_to=15190
+
+Пример ответа (фрагмент):
+
+```json
+{
+    "result": [
+        {
+            "portals": {
+                "portal_to": {
+                    "barriers": {
+                        "lift_minus_step": "0",
+                        "min_step_ramp": 0,
+                        "escalator": 1,
+                        "min_step": 0,
+                        "max_width": 73,
+                        "min_rail_width": null,
+                        "lift": false,
+                        "max_rail_width": null,
+                        "max_angle": null
+                    }
+                },
+                "portal_from": {
+                    "barriers": {
+                        "lift_minus_step": "0",
+                        "min_step_ramp": 1,
+                        "escalator": 2,
+                        "min_step": 37,
+                        "max_width": 75,
+                        "min_rail_width": 41,
+                        "lift": false,
+                        "max_rail_width": 88,
+                        "max_angle": 20
+                    }
+                }
+            },
+            "route": [
+                {
+...
+```
 
 [Полный ответ с входом-выходом](https://gist.github.com/simgislab/aa89fdb2fa0d218cce7c)
 
