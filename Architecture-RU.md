@@ -78,7 +78,7 @@
 nx.shortest_path_length(GRAPH[city], station_from, station_to)
 ```
 
-Далее к длине кратчайшего маршрута добавляется умозрительная дельта (5) и строятся все возможные маршруты длиной менее этой суммы:
+Далее к длине кратчайшего маршрута добавляется умозрительная дельта (5) и в этой окрестности строятся все возможные маршруты длиной менее этой суммы:
 
 ```Python
 nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
@@ -90,7 +90,48 @@ nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
 
 Пример ответа (фрагмент):
 
-  ааа
+```json
+{
+    "result": [
+        {
+            "portals": {
+                "portal_to": null,
+                "portal_from": null
+            },
+            "route": [
+                {
+                    "station_type": "regular",
+                    "barriers": null,
+                    "station_name": "Маяковская",
+                    "schema": "45.png",
+                    "station_line": {
+                        "color": "#44b85c",
+                        "name": "Замоскворецкая",
+                        "id": 2
+                    },
+                    "coordinates": [
+                        55.7701163251,
+                        37.595785151
+                    ],
+                    "id": 34
+                },
+                {
+                    "station_type": "interchange",
+                    "barriers": {
+                        "lift_minus_step": "0",
+                        "min_step_ramp": 21,
+                        "escalator": 1,
+                        "min_step": 21,
+                        "max_width": 95,
+                        "min_rail_width": null,
+                        "lift": false,
+                        "max_rail_width": null,
+                        "max_angle": null
+                    },
+
+```
+
+[Полный ответ](https://gist.github.com/simgislab/ce7ce842be8e3023a1b5)
 
 #### Извлечение информации о пересадках
 Пересадки извлекаются автоматически из построенного маршрута.
