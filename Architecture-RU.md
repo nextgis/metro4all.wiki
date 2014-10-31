@@ -74,20 +74,23 @@
 
 Станции откуда и куда используются для построения кратчайшего маршрута:
 
-  nx.shortest_path_length(GRAPH[city], station_from, station_to)
+```Python
+nx.shortest_path_length(GRAPH[city], station_from, station_to)
+```
 
 Далее к длине кратчайшего маршрута добавляется умозрительная дельта (5) и строятся все возможные маршруты длиной менее этой суммы:
 
-  nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
+```Python
+nx.all_simple_paths(GRAPH[city], station_from, station_to, minlength+delta)
+```
 
 Результат сортируется по длине, отбираются 3 кратчайших маршрута.
 
 Пример запроса: http://metro4all.org/ajax/ru/msk/routes/search?station_from=34&station_to=120
 
-Пример ответа:
+Пример ответа (фрагмент):
 
   ааа
-
 
 #### Извлечение информации о пересадках
 Пересадки извлекаются автоматически из построенного маршрута.
@@ -95,6 +98,10 @@
 #### Извлечение информации о порталах
 
 Если указаны ID порталов извлекается информация о параметрах маршрута.
+
+Пример запроса: http://metro4all.org/ajax/ru/msk/routes/search?station_from=34&portal_from=17360&station_to=120&portal_to=15190
+
+[Полный ответ с входом-выходом](https://gist.github.com/simgislab/aa89fdb2fa0d218cce7c)
 
 ### Мобильное приложение
 
