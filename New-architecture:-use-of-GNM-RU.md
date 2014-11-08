@@ -45,7 +45,7 @@
 
 6. **GdalGetDataset**. Получение источника данных, лежащего в основе сети network. Возвращает объект типа DataSource (GDALDataset или OGRDataSource?), см  http://gdal.org/python/ в разделе osgeo.ogr. Можно использовать для: чтения системных слоёв (например _gnm_graph, _gnm_rules, _gnm_meta) или слоёв с данными.
 
-dataset = gnm.GdalGetDataset(network)
+    `   dataset = gnm.GdalGetDataset(network)`
 
 7. **GdalStdAnalyserBlockVertex**, **GdalStdAnalyserUnblockVertex**. Блокировка / разблокировка вершины vertex (передаётся её GFID) в графе объекта analyser. Такая вершина не будет / будет участвовать в трассировке сети, например при вызове метода GdalStdAnalyserDijkstra (если вершина заблокирована - это аналогично разрыву в графе). Возвращает 0, если блокировка прошла успешно, иначе возвращает код ошибки.
 
