@@ -39,10 +39,12 @@
 
 5. **GdalGetFeatureByGFID**. Получение объекта с идентификатором gfid сети network. Возвращает объект типа Feature (OGRFeature), см  http://gdal.org/python/ в разделе osgeo.ogr. 
 
-    `   from osgeo import ogr    
-feature = gnm.GdalGetFeatureByGFID(network,gfid)`
+    `   from osgeo import ogr`
+
+    `   feature = gnm.GdalGetFeatureByGFID(network,gfid)`
 
 6. **GdalStdAnalyserBlockVertex**, **GdalStdAnalyserUnblockVertex**. Блокировка / разблокировка вершины vertex (передаётся её GFID) в графе объекта analyser. Такая вершина не будет / будет участвовать в трассировке сети, например при вызове метода GdalStdAnalyserDijkstra (если вершина заблокирована - это аналогично разрыву в графе). Возвращает 0, если блокировка прошла успешно, иначе возвращает код ошибки.
 
-    `   err = gnm.GdalStdAnalyserBlockVertex(analyser,vertex)    
-err = gnm.GdalStdAnalyserUnblockVertex(analyser,vertex)`
+    `   err = gnm.GdalStdAnalyserBlockVertex(analyser,vertex)`
+
+    `   err = gnm.GdalStdAnalyserUnblockVertex(analyser,vertex)`
