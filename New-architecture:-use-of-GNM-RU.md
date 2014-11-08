@@ -19,8 +19,8 @@
 
 ##Список Python методов GNM на примере их использования
 
-from osgeo import gnm
+`from osgeo import gnm`
 
-_// Открытие сети по заданному пути path._
-_// Возвращает: объект типа Сеть._
-network = gnm.GdalOpenNetwork(path)
+Открытие сети по заданному пути path.
+Возвращает: объект открытую сеть.
+`network = gnm.GdalOpenNetwork(path)`
