@@ -23,8 +23,8 @@
 
 1. Открытие сети по заданному пути path. Возвращает открытую сеть.
 
-`network = gnm.GdalOpenNetwork(path)`
+    `    network = gnm.GdalOpenNetwork(path)`
 
 2. Инициализация класса для анализа. Возвращает объект, содержащий граф, пригодный для анализа.
 
-`analyser = gnm.new_GdalStdAnalyser()`
+    `    analyser = gnm.new_GdalStdAnalyser()`
