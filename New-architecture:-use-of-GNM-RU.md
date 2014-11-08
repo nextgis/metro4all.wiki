@@ -43,7 +43,7 @@
 
     `   feature = gnm.GdalGetFeatureByGFID(network,gfid)`
 
-6. **GdalGetDataset**. Получение источника данных, лежащего в основе сети network. Возвращает объект типа DataSource (GDALDataset или OGRDataSource?), см  http://gdal.org/python/ в разделе osgeo.ogr. Можно использовать для: чтения системных слоёв (например _gnm_graph, _gnm_rules, _gnm_meta) или слоёв с данными.
+6. **GdalGetDataset**. Получение источника данных, лежащего в основе сети network. Возвращает объект типа DataSource (GDALDataset или OGRDataSource?), см  http://gdal.org/python/ в разделе osgeo.ogr. Можно использовать для: чтения системных слоёв (например _gnm_graph, _gnm_rules, _gnm_meta) или слоёв с данными (классовых слоёв).
 
     `   dataset = gnm.GdalGetDataset(network)`
 
@@ -55,49 +55,49 @@
 
 ## Синтаксис правил GNM
 
-class1,class2,class3 - любые имена классов, даже повторяющиеся или отсутствующие
-field1 - любое название поле (атрибута), даже отсутствующее
-constant1 - любая вещественная константа
-string1 - любая строка
+class1,class2,class3 - любые имена классов (слоёв с данными), даже повторяющиеся или отсутствующие;
+field1 - любое название поле (атрибута), даже отсутствующее;
+constant1 - любая вещественная константа;
+string1 - любая строка.
 	
 Правила для задания весов рёбер при соединении объектов классов:
 
-    `   CLASS class1 COSTS field1`
+`   CLASS class1 COSTS field1`
 
-    `   CLASS class1 COSTS constant1`
+`   CLASS class1 COSTS constant1`
 
-    `   CLASS class1 COSTS field1 + constant1`
+`   CLASS class1 COSTS field1 + constant1`
 
-    `   CLASS class1 COSTS field1 - constant1`
+`   CLASS class1 COSTS field1 - constant1`
 
-    `   CLASS class1 COSTS field1 * constant1`
+`   CLASS class1 COSTS field1 * constant1`
 
-    `   CLASS class1 COSTS field1 / constant1`
+`   CLASS class1 COSTS field1 / constant1`
 
 Правила для задания обратных весов рёбер при соединении объектов классов:
 
-    `   CLASS class1 INVCOSTS field1`
+`   CLASS class1 INVCOSTS field1`
 
-    `   CLASS class1 INVCOSTS constant1`
+`   CLASS class1 INVCOSTS constant1`
 
-    `   CLASS class1 INVCOSTS field1 + constant1`
+`   CLASS class1 INVCOSTS field1 + constant1`
 
-    `   CLASS class1 INVCOSTS field1 - constant1`
+`   CLASS class1 INVCOSTS field1 - constant1`
 
-    `   CLASS class1 INVCOSTS field1 * constant1`
+`   CLASS class1 INVCOSTS field1 * constant1`
 
-    `   CLASS class1 INVCOSTS field1 / constant1`
+`   CLASS class1 INVCOSTS field1 / constant1`
 
 Правила для задания направлений рёбер при соединении объектов классов:
 
-    `   CLASS class1 DIRECTS field1`
+`   CLASS class1 DIRECTS field1`
 
 Правила для задания ролей, которые можно учесть при анализе:
 
-    `   CLASS class1 BEHAVES string1`
+`   CLASS class1 BEHAVES string1`
 
 Правила возможности соединения объектов классов:
 
-    `   NETWORK CONNECTS class1 WITH class2`
+`   NETWORK CONNECTS class1 WITH class2`
 
-    `   NETWORK CONNECTS class1 WITH class2 VIA class3`
+`   NETWORK CONNECTS class1 WITH class2 VIA class3`
