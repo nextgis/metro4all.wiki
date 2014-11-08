@@ -29,10 +29,20 @@
 
     `    analyser = gnm.new_GdalStdAnalyser()`
 
-3. **GdalStdAnalyserPrepareGraph**. Подготовка граф сети network для анализа. Заполнение внутренних массивов analyser. Возвращает код ошибки, где 0 - нет ошибки, любое другое число - какая-то ошибка.
+3. **GdalStdAnalyserPrepareGraph**. Подготовка граф сети network для анализа c заполнением внутренних массивов analyser. Возвращает 0, если блокировка прошла успешно, иначе возвращает код ошибки.
 
     `    err = gnm.GdalStdAnalyserPrepareGraph(analyser,network)`
 
 4. **GdalStdAnalyserDijkstra**. Расчёт кратчайшего пути для графа в объекте analyser от вершины from до вершины to по алгоритму Дейкстры. Возвращает кортеж (tuple), элементы которого - кортежи, содержащие каждый по паре чисел: GFID (уникальный идентификатор) вершины и GFID ребра, ведущего к этой вершине. Элементы в возвращаемом кортеже упорядочены по пути, где первая пара - это (from, -1), а последняя - (to, <некое ребро>). Если путь был не найден, то кортеж будет пустым.
 
     `   path = gnm.GdalStdAnalyserDijkstra(analyser,from,to)`
+
+5. Получение объекта с идентификатором gfid сети network. Возвращает объект типа Feature (OGRFeature), см  http://gdal.org/python/ в разделе osgeo.ogr. 
+
+    `   from osgeo import ogr`
+    `   feature = gnm.GdalGetFeatureByGFID(network,gfid)`
+
+6. **GdalStdAnalyserBlockVertex**, **GdalStdAnalyserUnblockVertex**. Блокировка / разблокировка вершины vertex (передаётся её GFID) в графе объекта analyser. Такая вершина не будет / будет участвовать в трассировки сети, например при вызове метода GdalStdAnalyserDijkstra (если вершина заблокирована - это аналогично разрыву в графе). Возвращает 0, если блокировка прошла успешно, иначе возвращает код ошибки.
+
+    `   err = gnm.GdalStdAnalyserBlockVertex(analyser,vertex)`
+    `   err = gnm.GdalStdAnalyserUnblockVertex(analyser,vertex)`
