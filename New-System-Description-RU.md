@@ -27,6 +27,8 @@
 В неизменном виде остается таблица lines.csv со структурой:
 id_line;name_ru;name_en;name_*;color
 
+![Data Model](https://dl.dropboxusercontent.com/u/40653013/data-model-full.png)
+
 1.2. Схемы станций хранятся в растровых слоях (формат .png).
 
 Название слоя соответствует номеру станции.
