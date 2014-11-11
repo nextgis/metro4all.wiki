@@ -49,8 +49,8 @@ id_line;name_ru;name_en;name_*;color
 | **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | NULL| NULL | NULL |
 | **escalator**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
 | **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    | NULL  | NULL| NULL | NULL |
-| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| NULL | NULL |
-| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| NULL | NULL |
+| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| Integer | NULL |
+| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| Integer | NULL |
 
 ###Вопросы:
 1. на какой стадии точки и элементы станций получают id узла  (атрибут id в полигональном слое nodes)?
