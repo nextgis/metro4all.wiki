@@ -46,11 +46,11 @@ id_line;name_ru;name_en;name_*;color
 | **door**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
 | **turnstile**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
 | **wheelchair_platform**   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | Boolean    | NULL  | NULL| NULL | NULL |
-| **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | NULL| NULL | NULL |
+| **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | NULL| NULL | Boolean |
 | **escalator**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
 | **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    | NULL  | NULL| NULL | NULL |
-| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| Integer | NULL |
-| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| Integer | NULL |
+| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| Integer | Boolean |
+| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| Integer | Boolean |
 
 ###Вопросы:
 1. на какой стадии точки и элементы станций получают id узла  (атрибут id в полигональном слое nodes)?
