@@ -45,10 +45,10 @@ id_line;name_ru;name_en;name_*;color
 | **passage**               | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | Integer| NULL      | NULL       | NULL       |
 | **door**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       |
 | **turnstile**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       |
-| **wheelchair_platform**   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | NULL       |
+| **wheelchair_platform**   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | Boolean    |
 | **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       |
 | **escalator**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       |
-| **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | NULL       |
+| **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    |
 | **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       |
 | **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       |
 
