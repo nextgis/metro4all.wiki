@@ -44,7 +44,7 @@ id_line;name_ru;name_en;name_*;color
 | *passage*               | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | Integer| NULL      | NULL       | Boolean       | NULL  | NULL| NULL | NULL |
 | *door*                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | Boolean       | NULL  | NULL| NULL | NULL |
 | *turnstile*             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | Boolean       | NULL  | NULL| NULL | NULL |
-| *wheelchair_platform*   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | Boolean    | NULL  | NULL| NULL | NULL |
+| *wheelchair_platform*   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | Boolean    | NULL  | NULL| NULL | NULL |
 | *ramp*                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | Boolean       | Integer  | NULL| NULL | Boolean |
 | *escalator*             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | Boolean       | NULL  | NULL| NULL | NULL |
 | *elevator*              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    | NULL  | NULL| NULL | NULL |
