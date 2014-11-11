@@ -40,6 +40,18 @@ id_line;name_ru;name_en;name_*;color
 ![Data Model](https://dl.dropboxusercontent.com/u/40653013/data-model-full3.png)
 ![Data Model2](https://dl.dropboxusercontent.com/u/40653013/data-model-full5.png)
 
+|         type              |  id   | node_id  | oneway | geom_local | min_width | max_width |
+| :-----------------------: |:-----:|:--------:|:------:|:----------:|:---------:|:---------:| 
+| **passage**               | PK    | FK       | Boolean| Geometry   | NULL      | NULL      |
+| **door**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **turnstile**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **wheelchair_platform**   | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **escalator**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   |
+| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      |
+| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   |
+
 ###Вопросы:
 1. на какой стадии точки и элементы станций получают id узла  (атрибут id в полигональном слое nodes)?
 1. структура исходных данных не учитывает расписания движения поездов и не учитывает необходимость ожидания поезда при пересадке с одной платформы на другую. Нужно подумать, как в будущем мы будем решать данную проблему (путем использования открытых данных в других форматах или api других систем?).
