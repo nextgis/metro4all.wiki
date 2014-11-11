@@ -41,15 +41,15 @@ id_line;name_ru;name_en;name_*;color
 
 |         type              |  id   | node_id  | oneway | geom_local | min_width | max_width | length | cab_width | cab_length | outoforder | slope | steps | railing_count | railing_exist |
 | :-----------------------: |:-----:|:--------:|:------:|:----------:|:---------:|:---------:|:------:|:----------:|:----------:|:----------:|:-----:|:-----:| :-------------:|:------------:|
-| **passage**               | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | Integer| NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
-| **door**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
-| **turnstile**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
-| **wheelchair_platform**   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | Boolean    | NULL  | NULL| NULL | NULL |
-| **ramp**                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | NULL| NULL | Boolean |
-| **escalator**             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
-| **elevator**              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    | NULL  | NULL| NULL | NULL |
-| **stairs**                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| Integer | Boolean |
-| **rails_stairs**          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| Integer | Boolean |
+| *passage*               | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | Integer| NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
+| *door*                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
+| *turnstile*             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
+| *wheelchair_platform*   | PK    | FK       | Boolean| Geometry   | 0         | Integer   | Integer| NULL      | NULL       | Boolean    | NULL  | NULL| NULL | NULL |
+| *ramp*                  | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | NULL| NULL | Boolean |
+| *escalator*             | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | NULL      | NULL       | NULL       | NULL  | NULL| NULL | NULL |
+| *elevator*              | PK    | FK       | Boolean| Geometry   | 0         | Integer   | NULL   | Integer   | Integer    | Boolean    | NULL  | NULL| NULL | NULL |
+| *stairs*                | PK    | FK       | Boolean| Geometry   | NULL      | NULL      | NULL   | NULL      | NULL       | NULL       | NULL  | Integer| Integer | Boolean |
+| *rails_stairs*          | PK    | FK       | Boolean| Geometry   | Integer   | Integer   | NULL   | NULL      | NULL       | NULL       | Integer  | Integer| Integer | Boolean |
 
 ###Вопросы:
 1. на какой стадии точки и элементы станций получают id узла  (атрибут id в полигональном слое nodes)?
