@@ -37,7 +37,6 @@ id_line;name_ru;name_en;name_*;color
 
 1.4 Модель хранения данных
 
-![Data Model](https://dl.dropboxusercontent.com/u/40653013/data-model-full3.png)
 ![Data Model2](https://dl.dropboxusercontent.com/u/40653013/data-model-full5.png)
 
 |         type              |  id   | node_id  | oneway | geom_local | min_width | max_width | length | cab_width | cab_length | outoforder | slope | steps | railing_count | railing_exist |
