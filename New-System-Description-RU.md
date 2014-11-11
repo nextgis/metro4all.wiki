@@ -27,9 +27,6 @@
 В неизменном виде остается таблица lines.csv со структурой:
 id_line;name_ru;name_en;name_*;color
 
-![Data Model](https://dl.dropboxusercontent.com/u/40653013/data-model-full3.png)
-![Data Model2](https://dl.dropboxusercontent.com/u/40653013/data-model-full5.png)
-
 1.2. Схемы станций хранятся в растровых слоях (формат .png).
 
 Название слоя соответствует номеру станции.
@@ -37,6 +34,11 @@ id_line;name_ru;name_en;name_*;color
 Каждый растровый слой привязывается к локальной системе координат с помощью одноименного файла .pgw
 
 1.3. География линий метро хранится в файле lines.geojson
+
+1.4 Модель хранения данных
+
+![Data Model](https://dl.dropboxusercontent.com/u/40653013/data-model-full3.png)
+![Data Model2](https://dl.dropboxusercontent.com/u/40653013/data-model-full5.png)
 
 ###Вопросы:
 1. на какой стадии точки и элементы станций получают id узла  (атрибут id в полигональном слое nodes)?
