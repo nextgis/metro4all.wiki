@@ -2,7 +2,8 @@ Instruction for update map style and OSM data in current server.
 
 # Map data update
 * Drop tables in database, except spatial_ref_sys
-* Start an script in your computer. osm2pgsql know when it should promt for password.
+* Start an script in your computer. osm2pgsql know when it should promt for password.]
+
 `
 #!/bin/bash
 
