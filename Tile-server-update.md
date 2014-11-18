@@ -15,4 +15,4 @@ Instruction for update map style and OSM data in current server.
 # Map style update
 
 * git clone https://github.com/nextgis/metro4all_cartostyle - it is a tilemill project. Check tilemill version required for this style
-* Open it in tilemill, export to mapnik.
+* Open it in tilemill, export to Mapnik XML.
