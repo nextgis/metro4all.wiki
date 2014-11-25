@@ -8,7 +8,7 @@
 
 На сервере сервис и данные расположены здесь:
 
-/home/karavanjow/projects/metroaccess/metro4all 
+/home/karavanjow/projects/metro4all/metroaccess/
 
 Процесс обновления данных для веб-приложения:
 --------
