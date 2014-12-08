@@ -10,6 +10,24 @@ Edit:
 
 https://github.com/nextgis/metro4all/blob/master/web/backend.py
 
+Add 3-letter code to <code>cities</code>:
+
+```python
+cities = ['msk','spb','waw','min','kzn','ekb','niz','ams','lau']
+```
+
+Add city section to <code>config</code>:
+
+```python
+...
+'lau': dict(
+            mainmap=dict(center=[46.5218,6.6327], zoom=11),
+            city='lau',
+            route_css_class='city-9'
+)
+...
+```
+
 ##Restart
 
 ```bash
