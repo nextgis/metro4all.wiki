@@ -34,8 +34,8 @@ Start editing geometries to:
 Edit table of attributes to:
 
 * remove all fields except two
-* populate field NAME with line name
-* populate color field with hex for color
+* populate field NAME with line name, example: <code>Сокольническая линия</code>. In fact this is not used by the system and provided only for visualization purposes.
+* populate color field with hex for color, example: <code>#ed1b35</code>
 
 Save.
 
