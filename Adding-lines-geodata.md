@@ -1,7 +1,8 @@
-Go to 
+Go to [Overpass turbo](http://overpass-turbo.eu).
 
+Zoom to city extent that encompasses the whole subway system.
 
-Run Overpass query:
+Run Overpass query by copying and pasting query below and presssing Start:
 
 ```XML
 <!--
