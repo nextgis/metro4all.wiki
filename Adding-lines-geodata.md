@@ -5,11 +5,6 @@ Zoom to city extent that encompasses the whole subway system.
 Run Overpass query by copying and pasting query below and presssing Start:
 
 ```XML
-<!--
-This query looks for nodes, ways and relations 
-with the given key/value combination.
-Choose your region and hit the Run button above!
--->
 <osm-script>
   <query type="relation">
     <has-kv k="route" v="subway"/>
