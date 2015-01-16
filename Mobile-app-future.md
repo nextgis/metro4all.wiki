@@ -2,39 +2,46 @@
 
 Moscow only yet.
 
+* add a bar to choose end point in the city
 * добавление информации по маршруту на выходе (API или закачиваем базу данных для использования оффлайн?)
-* добавление плашки для выбора конечного места назначения в городе
-* добавление информации по маршруту в городе (API, Денис)
-* слияние главного экрана и роутингового экрана
+* add route information in the city (API, Denis)
+* merge main screen and routing screen
 
 ### Consistent isolation of accessibility layer
 
-* разбивка всех схем станций на слои и отключение слоя с цифрами на схемах
-* убрать сводку по маршруту и информацию по барьерам
+* break all schemes into more layers to allow switching off all the numbers
+* do not show route summary and barriers info if access-mode is turned off
 
 ### Crowdsourcing
 
-сделать возможность для пользователей передавать информацию об ошибках на схемах станций, карте города и на экране маршрута):
-- сделать режим "Отправка данных"
-- разработать форму отправки данных
-- сделать серверную часть (Саша Д.)
+What: allow users to send bug reports for station plans, route, map (?)
+
+- server-side engine to accept bug-reports
+- web frontend to show available reports (active, closed) as a table
+- functionality to send report card from mobile including: point of the plan (map?), photo, text
 
 ### Selecting exits-entrances via station plans
 
+What: in addition to selecting exits on the map allow user to select them on the plan
+
 ### Timings
+
+- time in seconds between stations (from metrocell data)
+- total time on the route
 
 ### Scheme representation
 
-branch bishop
-- сделать альтернативный главный экран с отображением схемы метро на карте города
-- сделать возможность выбора начальной и конечной станции с экрана карты (+ возможность перейти на экраны "карта входов-выходов" и "схема станции")
-- сделать возможной прокладку маршрута без обязательного выбора входа и выхода
-- сделать возможность отображения проложенного маршрута на карте города
-- решить проблему с параллельными линиями маршрутов
+What: In addition to possibility to choose stations from the list add possibility to choose stations on the map (branch bishop)
+
+- alternative activity with the map of the city overlaid with metro scheme
+- allow choosing start or end station from map activity (+ allow switching to exit map, station plan)
+- allow routing for stations only (no exits)
+- show calculated route on city map
+- do something about parallel lines
 
 ### Accessibility profiles
 
 branch incluhack
-- ввести 3 профиля МГН: колясочник, костыли, детская коляска
-- проверять наличие заданного списка барьеров для каждого из профилей (разные списки)
-- подсвечивать недоступные части маршрутов
+- introduce 3 access profiles: wheel-chair, elderly, stroller
+- check for list of barriers for a particular profile (lists are different)
+- highligh inaccessible route parts
