@@ -42,9 +42,13 @@ Save.
 Save just edited layer as lines.geojson in a particular folder.
 
 ##Update
+First edit line names endings in lines.csv. Than OGR SQL JOIN them with GeoJSON version to add and populate colors field.
 
 ```SQL
-ogr2ogr -f GeoJSON lines3.geojson lines2.geojson -nlt "LINESTRING" -sql "
+sed -i 's/кая/кая линия/g' lines.csv
+sed -i 's/вая/вая линия/g' lines.csv
+
+ogr2ogr -f GeoJSON lines.geojson lines2.geojson -nlt "LINESTRING" -sql "
     SELECT n.name AS name,l.color AS color FROM OGRGeoJSON n
       LEFT JOIN '/home/sim/work/metro4all/repo/data/msk/lines.csv'.lines l
         ON n.name = l.name_ru
