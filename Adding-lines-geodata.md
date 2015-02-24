@@ -40,3 +40,13 @@ Edit table of attributes to:
 Save.
 
 Save just edited layer as lines.geojson in a particular folder.
+
+##Update
+
+```SQL
+ogr2ogr -f GeoJSON lines3.geojson lines2.geojson -nlt "LINESTRING" -sql "
+    SELECT n.name AS name,l.color AS color FROM OGRGeoJSON n
+      LEFT JOIN '/home/sim/work/metro4all/repo/data/msk/lines.csv'.lines l
+        ON n.name = l.name_ru
+    WHERE OGR_GEOMETRY='LINESTRING'"
+```
