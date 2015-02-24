@@ -42,7 +42,7 @@ Save.
 Save just edited layer as lines.geojson in a particular folder.
 
 ##Update
-First edit line names endings in lines.csv. Than OGR SQL JOIN them with GeoJSON version to add and populate colors field.
+First edit line names endings in lines.csv (if needed! Like in msk. If don't - skip those). Than OGR SQL JOIN them with GeoJSON version to add and populate colors field.
 
 ```SQL
 sed -i 's/кая/кая линия/g' lines.csv
