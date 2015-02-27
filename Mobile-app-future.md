@@ -7,7 +7,7 @@ Moscow only yet.
 * add route information in the city (API, Denis)
 * merge main screen and routing screen
 
-### Consistent isolation of accessibility layer
+### Consistent isolation of accessibility layer - done
 
 * break all schemes into more layers to allow switching off all the numbers
 * do not show route summary and barriers info if access-mode is turned off
@@ -20,7 +20,7 @@ What: allow users to send bug reports for station plans, route, map (?)
 - web frontend to show available reports (active, closed) as a table
 - functionality to send report card from mobile including: point of the plan (map?), photo, text
 
-### Selecting exits-entrances via station plans
+### Selecting exits-entrances via station plans - done
 
 What: in addition to selecting exits on the map allow user to select them on the plan
 
