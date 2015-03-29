@@ -19,19 +19,19 @@ Run Overpass query by copying and pasting query below and presssing Start:
 </osm-script>
 ```
 
-Save result as GeoJSON.
+Export result as GeoJSON.
 
-Open GeoJSON in QGIS. When it asks what to add, choose lines (not point).
+Open GeoJSON in QGIS. When it asks what to add, choose lines (not points).
 
 Save new layer as ESRI Shapefile.
 
-Start editing geometries to:
+If needed, start editing geometries to:
 
 * remove extra lines
 * convert to single line if the routes are shared (keep double lines if they are not)
 
 
-Edit table of attributes to:
+If needed, edit table of attributes to:
 
 * remove all fields except two
 * populate field NAME with line name, example: <code>Сокольническая линия</code>. In fact this is not used by the system and provided only for visualization purposes.
