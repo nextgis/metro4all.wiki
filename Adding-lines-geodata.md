@@ -54,3 +54,8 @@ ogr2ogr -f GeoJSON lines.geojson lines2.geojson -nlt "LINESTRING" -sql "
         ON n.name = l.name_ru
     WHERE OGR_GEOMETRY='LINESTRING'"
 ```
+
+in Windows:
+```SQL
+ogr2ogr -f GeoJSON lines.geojson lines2.geojson -nlt "LINESTRING" -sql "SELECT n.name AS name,l.color AS color FROM OGRGeoJSON n LEFT JOIN 'lines.csv'.lines l ON n.name = l.name_ru WHERE OGR_GEOMETRY='LINESTRING'"
+```
