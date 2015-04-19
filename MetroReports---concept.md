@@ -43,6 +43,7 @@ JSON:
 1. local date-time
 1. coordx, coordy
 1. cat_id
+1. data package version
 1. text
 1. photo_links
 1. email
