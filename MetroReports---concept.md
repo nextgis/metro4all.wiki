@@ -37,6 +37,8 @@
 
 JSON:
 
+1. id_lang_device
+1. id_lang_data
 1. id_node
 1. local date-time
 1. coordx, coordy
