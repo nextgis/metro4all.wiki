@@ -42,7 +42,7 @@ JSON:
 1. id_node
 1. local date-time
 1. coordx, coordy
-1. cat_id
+1. category name
 1. data package version
 1. text
 1. photo_links
