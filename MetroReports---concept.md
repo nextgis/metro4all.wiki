@@ -36,6 +36,7 @@
 ###Sent to server
 
 JSON:
+
 1. id_node
 1. local date-time
 1. coordx, coordy
@@ -45,6 +46,7 @@ JSON:
 1. email
 
 JPG:
+
 1. фото передаются файлами
 
 
