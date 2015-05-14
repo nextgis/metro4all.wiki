@@ -37,4 +37,6 @@
 
 ##Добавить юзкейс для веб
 
+https://developers.google.com/photo-sphere/metadata/ - открытый формат метаданных для Google Photosphere
+
 ##Добавить юзкейс для мобильного
